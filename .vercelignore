@@ -1,0 +1,6 @@
+backend/
+.venv/
+*.png
+!public/**
+Dockerfile
+docs/
